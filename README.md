@@ -23,7 +23,7 @@ android:label="flutter_appicon_splashscreen"
 
 - Lets add the `AppIcons` first
 - Make the icons according to your project
-- Samples present int the `assets/images/app` for the reference
+- Samples present in the `assets/images` for the reference
 
 ### Add dev dependency:
 
@@ -53,6 +53,8 @@ flutter_launcher_icons:
 dart run flutter_launcher_icons
 ```
 
+**Now run your app**
+
 [For further details about flutter_launcher_icons](https://pub.dev/packages/flutter_launcher_icons)
 
 ## SplashScreen
@@ -60,7 +62,7 @@ dart run flutter_launcher_icons
 ### Add dependency:
 
 ```bash
-# add the dev dependency to your project
+# add the dependency to your project
 flutter pub add flutter_native_splash
 ```
 
@@ -94,5 +96,7 @@ flutter_native_splash:
 ```bash
 dart run flutter_native_splash:create
 ```
+
+**Now run your app**
 
 [For further details about flutter_native_splash](https://pub.dev/packages/flutter_native_splash)
