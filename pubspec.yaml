@@ -1,0 +1,53 @@
+name: flutter_appicon_splashscreen
+description: "A new Flutter project."
+publish_to: 'none' 
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  cupertino_icons: ^1.0.8
+  flutter_native_splash: ^2.4.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    
+# AppIcon settings
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/icon.png"
+  adaptive_icon_foreground: "assets/images/foreground.png"
+  adaptive_icon_background: "assets/images/background.png"
+  remove_alpha_ios: true
+  
+# SplashScreen settings
+flutter_native_splash:
+  android: true
+  ios: true
+
+  color: "#D64151"
+  image: assets/images/splashscreen.png
+  branding: assets/images/brandimage.png
+
+  branding_bottom_padding_ios: 35
+
+  color_dark: "#332828"
+
+  android_12:
+    color: "#D64151"
+    color_dark: "#332828"
+    image: assets/images/android12splash.png
+    branding: assets/images/brandimage.png
